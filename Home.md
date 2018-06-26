@@ -6,8 +6,8 @@ If you have any any questions, please send an email to support@stavix.cn. Your c
 ## **Downloading and building**
 
 ```
-git clone https://github.com/gxb2525775/media_build.git
-git clone --depth=1 https://github.com/gxb2525775/linux_media.git -b latest ./media
+git clone https://github.com/GUIFPGA/media_build.git
+git clone --depth=1 https://github.com/GUIFPGA/linux_media.git -b latest ./media
 cd media_build
 make dir DIR=../media
 make allyesconfig
