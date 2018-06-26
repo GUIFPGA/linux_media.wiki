@@ -32,19 +32,6 @@ sudo reboot
 ~/media_build $ sudo reboot
 ```
 
-## Optionaly needed if not installed already
-
-If you build fails with the message
-
-```
-Can't locate Proc/ProcessTable.pm in @INC (you may need to install the Proc::ProcessTable module)
-```
-
-Install the missing perl module
-
-```
-sudo apt-get install libproc-processtable-perl
-```
 
 ## FAQ
 If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your previous Media Tree installation (usually duplicated modules in two different places).
