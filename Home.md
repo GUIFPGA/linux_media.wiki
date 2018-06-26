@@ -1,4 +1,4 @@
-Welcome to the wiki!
+Welcome to wiki!
 ## Support
 
 If you have any any questions, please send an email to support@stavix.cn. Your comments and advice will be highly appreciated.
