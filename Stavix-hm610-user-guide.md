@@ -1,4 +1,4 @@
-Welcome to wiki!
+Welcome to wiki!Stavix latest News and new product you can find here http://www.stavix.cn/
 ## Support
 
 If you have any any questions, please send an email to support@stavix.cn. Your comments and advice will be highly appreciated.
