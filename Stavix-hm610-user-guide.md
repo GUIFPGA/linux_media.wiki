@@ -1,5 +1,11 @@
 Welcome to wiki!Stavix latest News and new product you can find here http://www.stavix.cn
-
+## **Note**
+ If you are installs this drive for the first time, you need to prioritize the following library files
+```
+sudo apt-get install gcc
+sudo apt-get install patchutils
+sudo apt-get install libproc-processtable-perl
+```
 ## **Downloading and building**
 
 ```
